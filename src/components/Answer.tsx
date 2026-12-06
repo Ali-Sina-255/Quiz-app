@@ -1,11 +1,17 @@
 import React from 'react';
 
-const Answer = () => {
+const Answer = ({data}) => {
+  console.log(data)
   return (
-    <div>
-      Answer
-      <p>First Answer</p>
-    </div>
+     <>
+          {data.questions[data.currentQuestionIndex].incorrectAnswers.map((answer) => {
+        return (
+          <ul>
+            <li>{answer}</li>
+          </ul>
+        );
+      })}
+     </>
   );
 };
 
