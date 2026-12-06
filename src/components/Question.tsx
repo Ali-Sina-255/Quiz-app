@@ -11,7 +11,9 @@ const Question = () => {
   return (
     <div>
       <p>First Question</p>
-      <p>Question 2 / out of {state.questions.length}</p>
+      <p>
+        Question {state.currentQuestionIndex + 1} / out of {state.questions.length}
+      </p>
       {state.questions[state.currentQuestionIndex].question}
       <Answer data={state} />
 
