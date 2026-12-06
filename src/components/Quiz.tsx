@@ -1,7 +1,11 @@
 import React from 'react';
-
+import Question from './Question';
 const Quiz = () => {
-  return <div>Quiz</div>;
+  return (
+    <div>
+      <Question />
+    </div>
+  );
 };
 
 export default Quiz;
